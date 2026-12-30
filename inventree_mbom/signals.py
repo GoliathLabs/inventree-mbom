@@ -48,7 +48,7 @@ def on_machine_center_saved(sender, instance, created, **kwargs):
 def _check_and_schedule(rate_instance, rate_field: str):
     """Check plugin setting and schedule pricing updates if auto-recalc is on."""
     try:
-        from plugin.registry import registry
+        from plugin import registry
         from . import PLUGIN_SLUG
 
         plugin = registry.get_plugin(PLUGIN_SLUG)
